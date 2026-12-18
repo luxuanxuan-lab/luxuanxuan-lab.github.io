@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About Me"
+title: "About My Lab"
 author_profile: true
 redirect_from: 
   - /about/
@@ -10,7 +10,7 @@ redirect_from:
 Welcome to my lab homepage! I am currently a faculty member / researcher in Department of Food Science and Nutrition at **The Hong Kong Polytechnic University (PolyU)**, Hong Kong.
 
 ## Research Interests
-My research focuses on developing **bioactive smart-delivery systems** to enhance the stability, control-release, bioaccessibility, and functional efficacy of various bioactives (phytochemicals, probiotics, small gene sequences, peptides, etc.) for food, pharmaceutical, and personal care applications, including:
+My lab focuses on developing **bioactive smart-delivery systems** to enhance the stability, control-release, bioaccessibility, and functional efficacy of various bioactives (phytochemicals, probiotics, small gene sequences, peptides, etc.) for food, pharmaceutical, and personal care applications, including:
 * "Green" colloidal emulsifiers and Pickering emulsions
 * Various emulsions and gels delivery system
 * 3D-printed food & dysphagia food
