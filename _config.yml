@@ -23,7 +23,7 @@ repository               : "luxuanxuan-lab/luxuanxuan-lab.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "图片_20231031153820.png"
+  avatar           : "profile.png"
   name             : "Xuanxuan Lu"
   pronouns         : # example: "she/her"  
   bio              : "Researcher in Bioactive Smart Delivery Systems"
