@@ -17,5 +17,6 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
 * **Smart biomass-based nano/microparticle delivery system for diseases prevention/treatment**
 * **Machine-learning/AI oriented delivery system development**
 
-
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+We welcome responsible and passionate students/researchers to join our team.
+Please send your CV and cover letter to Prof. Xuanxuan Lu via email.
+                    xuanxuan.lu@polyu.edu.hk 
