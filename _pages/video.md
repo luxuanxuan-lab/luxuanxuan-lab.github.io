@@ -2,7 +2,7 @@
 layout: single
 title: "Video"
 permalink: /video/
-author_profile: true
+author_profile: fasle
 ---
 
 <p style="font-size: 1.25em; font-weight: bold; margin-bottom: 12px;">3D printed fat-reduced chocolate</p>
