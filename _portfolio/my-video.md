@@ -1,6 +1,6 @@
 ---
 title: "Research Video"
-excerpt: "*3D printed fat-reduced chocolate*<br/><img src='https://img.youtube.com/vi/a1DDE7gyJ7Q/hqdefault.jpg' style='width: 100%; max-width: 520px; border-radius: 10px; margin-top: 8px;'>"
+excerpt: "<span style='font-size: 1.3em; font-weight: bold;'>3D printed fat-reduced chocolate</span><br/><iframe width='100%' height='315' style='max-width: 560px; border-radius: 10px; margin-top: 8px;' src='https://www.youtube.com/embed/a1DDE7gyJ7Q' title='YouTube video player' frameborder='0' allowfullscreen></iframe>"
 collection: portfolio
 ---
 
