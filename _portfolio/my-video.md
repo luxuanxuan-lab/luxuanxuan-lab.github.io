@@ -1,6 +1,6 @@
 ---
 title: "Research Video"
-excerpt: "3D printed fat-reduced chocolate"
+excerpt: "Short description of the video<br/><img src='https://img.youtube.com/vi/a1DDE7gyJ7Q/hqdefault.jpg' width='400'>"
 collection: portfolio
 ---
 
