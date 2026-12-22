@@ -21,7 +21,7 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
   <img src="/images/Pickering-1.png" alt="Research highlight 1" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block;">
   <img src="/images/3D-1.png" alt="Research highlight 2" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block;">
   <img src="/images/soft-1.png" alt="Research highlight 3" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block;">  
-  <img src="/images/Cancer-1.png" alt="Research highlight 3" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block;">
+  <img src="/images/cancer-1.png" alt="Research highlight 3" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block;">
 </div>
 
 We welcome responsible and passionate students/researchers to join our team.
