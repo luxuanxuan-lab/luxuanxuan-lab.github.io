@@ -36,3 +36,30 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* 统一全站字体大小（所有页面一致、略微缩小） */
+html {
+  font-size: 14px; /* Academic Pages 默认通常是 16px，嫌小可调成 15px，嫌大调成 13px */
+}
+
+body,
+.page__content,
+.page__content p,
+.page__content li,
+.archive__item-excerpt,
+.author__content p,
+.author__bio {
+  font-size: 14px !important;
+  line-height: 1.6;
+}
+
+.page__content h1, .page__title {
+  font-size: 1.5rem !important;
+}
+
+.page__content h2 {
+  font-size: 1.25rem !important;
+}
+
+.page__content h3 {
+  font-size: 1.1rem !important;
+}
