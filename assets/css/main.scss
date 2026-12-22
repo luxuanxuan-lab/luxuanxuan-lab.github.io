@@ -55,7 +55,6 @@ body,
 .page__content h1, .page__title {
   font-size: 1.5rem !important;
 }
-.page { width: 100%; max-width: 100%; }
 
 .page__content h2 {
   font-size: 1.25rem !important;
@@ -63,4 +62,36 @@ body,
 
 .page__content h3 {
   font-size: 1.1rem !important;
+}
+
+/* 修复左右分栏重叠并放宽内容区 */
+#main {
+  max-width: 1440px !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 64em) {
+  #main {
+    display: flex !important;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .sidebar {
+    position: static !important;
+    float: none !important;
+    width: 240px !important;
+    flex-shrink: 0;
+    margin-bottom: 0 !important;
+  }
+
+  .page,
+  .archive {
+    float: none !important;
+    width: 100% !important;
+    flex: 1;
+    min-width: 0; /* 防止 grid 图片撑破容器或溢出 */
+    padding-right: 0 !important;
+  }
 }
