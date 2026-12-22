@@ -17,5 +17,9 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
 * **Smart biomass-based nano/microparticle delivery system for diseases prevention/treatment**
 * **Machine-learning/AI oriented delivery system development**
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="/images/Pickering-1.jpg" alt="Research highlight" style="width: 100%; max-width: 640px; height: auto; border-radius: 10px;">
+</div>
+
 We welcome responsible and passionate students/researchers to join our team.
 Please send your CV and cover letter to Prof. Xuanxuan Lu via email xuanxuan.lu@polyu.edu.hk. 
