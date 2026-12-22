@@ -18,7 +18,7 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
 * **Machine-learning/AI oriented delivery system development**
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="/images/Pickering-1.jpg" alt="Research highlight" style="width: 100%; max-width: 640px; height: auto; border-radius: 10px;">
+  <img src="/images/Pickering-1.png" alt="Research highlight" style="width: 100%; max-width: 640px; height: auto; border-radius: 10px;">
 </div>
 
 We welcome responsible and passionate students/researchers to join our team.
