@@ -17,11 +17,9 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
 * **Smart biomass-based nano/microparticle delivery system for diseases prevention/treatment**
 * **Machine-learning/AI oriented delivery system development**
 
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin: 12px 0; align-items: start;">
-  <img src="/images/Pickering-1.png" alt="Research highlight 1" style="width: 100%; height: auto; margin: 0; border-radius: 2px; display: block;">
-  <img src="/images/3D-1.png" alt="Research highlight 2" style="width: 100%; height: auto; margin: 0; border-radius: 2px; display: block;">
-  <img src="/images/soft-1.png" alt="Research highlight 3" style="width: 100%; height: auto; margin: 0; border-radius: 2px; display: block;">
-  <img src="/images/cancer-1.png" alt="Research highlight 4" style="width: 100%; height: auto; margin: 0; border-radius: 2px; display: block;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2px; margin: 12px 0; align-items: start;">
+  <img src="/images/H-1.png" alt="Research highlight 1" style="width: 100%; height: auto; margin: 0; border-radius: 2px; display: block;">
+  <img src="/images/H-2.png" alt="Research highlight 2" style="width: 100%; height: auto; margin: 0; border-radius: 2px; display: block;">
 </div>
 
 We welcome responsible and passionate students/researchers to join our team.
