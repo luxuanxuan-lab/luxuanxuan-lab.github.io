@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 {% assign ordered_posts = site.posts | sort: 'order' %}
-{% for post in site.posts %}
+{% for post in ordered_posts %}
   <article class="news-archive-item" style="margin-bottom: 2.2rem;">
     <h3 class="news-archive-title" style="font-size: 1.45rem; color: #1a5fb4; margin-bottom: 0.5rem; font-weight: 600;">
       {{ post.title }}
