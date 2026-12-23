@@ -15,5 +15,10 @@ redirect_from:
     <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
     {% capture written_year %}{{ year }}{% endcapture %}
   {% endif %}
-  {% include archive-single.html %}
+  <article class="archive__item" style="margin-bottom: 2.2rem;">
+    <h3 class="archive__item-title" style="margin-bottom: 0.4rem;">{{ post.title }}</h3>
+    <div class="page__content">
+      {{ post.content }}
+    </div>
+  </article>
 {% endfor %}
