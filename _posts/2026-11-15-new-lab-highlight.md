@@ -3,6 +3,7 @@ title: "Our several research outcomes gain wide attention in social media"
 collection: posts
 date: 2026-10-10
 author_profile: false
+order: 3
 ---
 
 Our several research outcomes on Pickering emulsion gels/bigels has gained wide attention in social media.
