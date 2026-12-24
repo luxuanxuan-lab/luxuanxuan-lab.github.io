@@ -1,11 +1,11 @@
 ---
 layout: archive
-title: "CV"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
+
 ## Academic and Professional Experience
 *2024–present, **Assistant Professor**, Department of Food Science and Nutrition, The Hong Kong Polytechnic University (PolyU), Hong Kong
 *03/2020-02/2024，Associate Professor, Department of Food Science, Jinan University, China  
