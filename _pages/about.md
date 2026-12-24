@@ -23,4 +23,4 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
 </div>
 
 We welcome responsible and passionate students/researchers to join our team.
-Please send your CV and cover letter to Prof. Xuanxuan Lu via email xuanxuan.lu@polyu.edu.hk. 
+Please send your CV and cover letter to Prof. Xuanxuan Lu via email **xuanxuan.lu@polyu.edu.hk**. 
