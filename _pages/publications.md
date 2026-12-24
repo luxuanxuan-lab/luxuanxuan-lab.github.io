@@ -44,10 +44,10 @@ author_profile: true
 22. Cai, Q., Zhong, Y., Huang, Q., Huang, G., & **Lu, X.** (2023). Co-incorporation of probiotics into 3D printed custard cream with hydrophilic and hydrophobic bioactives. *Food Hydrocolloids*, 142, 108809.
 23. Dong, J., Zheng, Z., Zhou, M., Wang, Y., Chen, J., Cen, J., Cao, T., Yang, T., Xu, Y., Shu, G., et al. (2023). EGCG-LYS Fibrils-Mediated CircMAP2K2 Silencing Decreases the Proliferation and Metastasis Ability of Gastric Cancer Cells in Vitro and in Vivo. *Advanced Science*, 10(32), 2304075.
 24. Hu, H., Guo, J., Huang, Z., Huang, Q., & **Lu, X.** (2023). Effect of different hydrocolloids on the physicochemical, printing, and digestion properties of 3D printed purple sweet potato. *Food Hydrocolloids*, 144, 109058.
-25. Pan, Y., **Lu, X.**, Shu, G., Cen, J., Lu, J., Zhou, M., Huang, K., Dong, J., Li, J., Lin, H., et al. (2023). Extracellular vesicle-mediated transfer of LncRNA IGFL2-AS1 confers sunitinib resistance in renal cell carcinoma. *Cancer Research*, 83(1), 103–116.
+25. Pan, Y., **Lu, X.**, Shu, G., Cen, J., Lu, J., Zhou, M., Huang, K., Dong, J., Li, J., Lin, H., et al. (2023). Extracellular vesicle-mediated transfer of LncRNA IGFL2-AS1 confers sunitinib resistance in renal cell carcinoma. *Cancer Research*, 83(1), 103–116.**(ESI highly cited paper)**
 26. Shu, G., **Lu, X.**, Pan, Y., Cen, J., Huang, K., Zhou, M., Lu, J., Dong, J., Han, H., Chen, W., et al. (2023). Exosomal circSPIRE1 mediates glycosylation of E-cadherin to suppress metastasis of renal cell carcinoma. *Oncogene*, 42(22), 1802–1820.
-27. Xie, D., Hu, H., Huang, Q., & **Lu, X.** (2023). Development and characterization of food-grade bigel system for 3D printing applications: Role of oleogel/hydrogel ratios and emulsifiers. *Food Hydrocolloids*, 139, 108565.
-28. Xie, D., Hu, H., Huang, Q., & **Lu, X.** (2023). Influence of oleogel/hydrogel ratios and emulsifiers on structural and digestion properties of food-grade 3D printed bigels as carriers for quercetin and catechin. *Food Hydrocolloids*, 144, 108948.
+27. Xie, D., Hu, H., Huang, Q., & **Lu, X.** (2023). Development and characterization of food-grade bigel system for 3D printing applications: Role of oleogel/hydrogel ratios and emulsifiers. *Food Hydrocolloids*, 139, 108565. **(ESI highly cited paper)**
+28. Xie, D., Hu, H., Huang, Q., & **Lu, X.** (2023). Influence of oleogel/hydrogel ratios and emulsifiers on structural and digestion properties of food-grade 3D printed bigels as carriers for quercetin and catechin. *Food Hydrocolloids*, 144, 108948.**(ESI highly cited paper)**
 29. You, S., Huang, Q., & **Lu, X.** (2023). Development of fat-reduced 3D printed chocolate by substituting cocoa butter with water-in-oil emulsions. *Food Hydrocolloids*, 135, 108114.
 
 ## 2022
@@ -88,8 +88,8 @@ author_profile: true
 
 ## 2018
 58. **Lu, X.**, Wang, Y., Li, Y., & Huang, Q. (2018). Assembly of Pickering emulsions using milled starch particles with different amylose/amylopectin ratios. *Food Hydrocolloids*, 84, 47–57.
-59. **Lu, X.**, Xiao, J., & Huang, Q. (2018). Pickering emulsions stabilized by media-milled starch particles. *Food Research International*, 105, 140–149.
-60. **Lu, X.**, Zhang, H., Li, Y., & Huang, Q. (2018). Fabrication of milled cellulose particles-stabilized Pickering emulsions. *Food Hydrocolloids*, 77, 427–435.
+59. **Lu, X.**, Xiao, J., & Huang, Q. (2018). Pickering emulsions stabilized by media-milled starch particles. *Food Research International*, 105, 140–149.**(ESI highly cited paper)**
+60. **Lu, X.**, Zhang, H., Li, Y., & Huang, Q. (2018). Fabrication of milled cellulose particles-stabilized Pickering emulsions. *Food Hydrocolloids*, 77, 427–435.**(ESI highly cited paper)**
 61. Qi, L., Luo, Z., & **Lu, X.** (2018). Facile synthesis of starch-based nanoparticle stabilized Pickering emulsion: its pH-responsive behavior and application for recyclable catalysis. *Green Chemistry*, 20(7), 1538–1550.
 62. Xi, Y., Luo, Z., **Lu, X.**, & Peng, X. (2018). Modulation of cyclodextrin particle amphiphilic properties to stabilize Pickering emulsion. *Journal of Agricultural and Food Chemistry*, 66(1), 228–237.
 
