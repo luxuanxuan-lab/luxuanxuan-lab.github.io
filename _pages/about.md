@@ -45,7 +45,7 @@ My lab focuses on developing **bioactive smart-delivery systems** to enhance the
     margin: 12px 0;
     overflow: hidden;
     border-radius: 4px;
-    background: #000;
+    background: #fff;
   }
 
   .lab-carousel-slide {
