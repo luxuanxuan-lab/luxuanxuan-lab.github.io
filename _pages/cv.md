@@ -7,9 +7,9 @@ redirect_from:
 ---
 
 ## Academic and Professional Experience
-- 2024–present, **Assistant Professor**: *Department of Food Science and Nutrition, The Hong Kong Polytechnic University (PolyU), Hong Kong*
-- 03/2020–02/2024, **Associate Professor**: *Department of Food Science, Jinan University, China*
-- 10/2017–12/2019, **Postdoc**: *Department of Food Science, Rutgers, The State University of New Jersey, USA*
+- 2024–present, **Assistant Professor**, Department of Food Science and Nutrition, The Hong Kong Polytechnic University (PolyU), Hong Kong
+- 03/2020–02/2024, **Associate Professor**, Department of Food Science, Jinan University, China
+- 10/2017–12/2019, **Postdoc**, Department of Food Science, Rutgers, The State University of New Jersey, USA
     
 ## Services & Honors
 * 2026–present, **Executive Editor**: *Food Research International*
