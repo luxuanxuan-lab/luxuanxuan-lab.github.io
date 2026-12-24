@@ -6,12 +6,16 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-
+## Academic and Professional Experience
+*2024–present, **Assistant Professor**, Department of Food Science and Nutrition, The Hong Kong Polytechnic University (PolyU), Hong Kong
+*03/2020-02/2024，Associate Professor, Department of Food Science, Jinan University, China  
+*10/2017-12/2019，Postdoc, Department of Food Science, Rutgers, The State University of New Jersey, USA 
+    
 ## Services & Honors
-* **2026–present**, Executive Editor: *Food Research International*
-* **2024–present**, Associate Editor: *Food Research International*
-* **2024–2026**, The World’s Top 2% Most-cited Scientists, Stanford University
-* **2023**, Special Award, China Food Industry Association Science and Technology Award (“Key technology and industrialization application of functional food stability and bioactivity enhancement”)
+* 2026–present, **Executive Editor**: *Food Research International*
+* 2024–present, **Associate Editor**: *Food Research International*
+* 2024–2026, **The World’s Top 2% Most-cited Scientists**, Stanford University
+* 2023, **Special Award, China Food Industry Association Science and Technology Award** (“Key technology and industrialization application of functional food stability and bioactivity enhancement”)
 
 ## Awarded Grants
 1. **Approach and mechanism of interface engineering to improve oxidation stability of diglycerol-based emulsion.** National Natural Science Foundation–Youth Science Foundation Project (No. 32301971), 2024–2026, ¥300,000.
