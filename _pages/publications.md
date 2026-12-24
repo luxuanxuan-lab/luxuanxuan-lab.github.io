@@ -9,6 +9,10 @@ author_profile: true
   <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
 
+## Books / Book Chapters
+- Book: Zhigang Luo, **Xuanxuan Lu**. (2024). *Bioactive Delivery Technology for Food Nutraceuticals* (Chinese version). ISBN: 978-7-5623-7304-9. 
+  
+## Journals
 ## 2026
 1. Cai, Q., & **Lu, X.** (2026). Turning whole soybean-derived formulations into plant-based meat analogues: 3D printed Pickering bigels stabilized by media-milled soybean particles. *Food Hydrocolloids*, 112622.
 2. Cai, Q., & **Lu, X.** (2026). Milled corn silk particles-stabilized Pickering emulsion-based oleogel/bigel: Effect of gelator-colloidal particles interactions on microstructure, 3D printing and digestion properties. *Food Research International*, 230, 118576.
