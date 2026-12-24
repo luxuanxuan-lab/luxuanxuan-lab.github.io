@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my lab homepage! We are an interdisciplinary research team who interested in bioactive smart-delivery system design based in Department of Food Science and Nutrition at **The Hong Kong Polytechnic University (PolyU)**, Hong Kong.
+Welcome to my lab homepage! We are an interdisciplinary research team who are interest in bioactive smart-delivery system design based in Department of Food Science and Nutrition at **The Hong Kong Polytechnic University (PolyU)**, Hong Kong.
 
 ## Research Interests
 My lab focuses on developing **bioactive smart-delivery systems** to enhance the stability, control-release, bioaccessibility, and functional efficacy of various bioactives (phytochemicals, probiotics, small gene sequences, peptides, etc.) for food, pharmaceutical, and personal care applications, including:
