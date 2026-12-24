@@ -24,12 +24,12 @@ repository               : "luxuanxuan-lab/luxuanxuan-lab.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Xuanxuan Lu"
+  name             : "Prof. Xuanxuan Lu, BSc, MSc, PhD"
   pronouns         : # example: "she/her"  
   bio              : "Researcher in Bioactive Smart Delivery Systems"
   location         : "Hong Kong"
   employer         : "The Hong Kong Polytechnic University"
-  uri              : # URL
+  uri              : "https://www.polyu.edu.hk/fsn/people/academic-staff/prof-lu-xuanxuan/"
   email            : "xuanxuan.lu@polyu.edu.hk" 
 
   # Academic websites
