@@ -18,14 +18,15 @@ redirect_from:
 * 2023, **Special Award, China Food Industry Association Science and Technology Award** (“Key technology and industrialization application of functional food stability and bioactivity enhancement”)
 
 ## Awarded Grants
-1. **Approach and mechanism of interface engineering to improve oxidation stability of diglycerol-based emulsion.** National Natural Science Foundation–Youth Science Foundation Project (No. 32301971), 2024–2026, ¥300,000.
-2. **Exploration of Functional Probiotics and Enhancement of Biological Efficacy.** National Foreign Expert Project, 2024–2025, ¥200,000.
-3. **Development and demonstration of key technologies and equipment for green processing of healthy special oils and fats.** Guangdong Key Research and Development Project (No. 2021A1515110651), 2021–2024, ¥13,000,000.
-4. **Mechanism of Pickering emulsion stabilized by milled starch/polyphenols complexed particles.** Guangdong Basic and Applied Basic Research Foundation (No. 2021A1515110651), 2021–2024, ¥100,000.
-5. **Mechanism of digestion and metabolism of Pickering emulsion stabilized by milled black rice particles.** Guangzhou Basic and Applied Basic Research Foundation (No. 202201010501), 2022–2024, ¥50,000.
-6. **Deep processing and industrialization of rice products.** Guangdong Province Rural Science and Technology Special Correspondent Project (No. 32422017), 2021–2024, ¥300,000.
-7. **Multi-dimensional anti-oxidation mechanism of Pickering emulsion stabilized by milled black rice particles.** Fundamental Research Funds for the Central Universities (No. 21621010), 2021–2022, ¥90,000.
-8. **Functional food delivery efficiency technology innovation team.** Program for Guangdong Introducing Innovative and Entrepreneurial Teams (No. 2019ZT08N291), 2020–2025, ¥10,000,000.
+1.**An intelligent food preparation system to provide nutrient-optimised soft meals for persons with disabilities.** Fu Hong Society, 2026-2029, HKD 800,000.
+2. **Approach and mechanism of interface engineering to improve oxidation stability of diglycerol-based emulsion.** National Natural Science Foundation–Youth Science Foundation Project, 2024–2026, ¥300,000.
+3. **Exploration of Functional Probiotics and Enhancement of Biological Efficacy.** National Foreign Expert Project, 2024–2025, ¥200,000.
+4. **Development and demonstration of key technologies and equipment for green processing of healthy special oils and fats.** Guangdong Key Research and Development Project, 2021–2024, ¥13,000,000.
+5. **Mechanism of Pickering emulsion stabilized by milled starch/polyphenols complexed particles.** Guangdong Basic and Applied Basic Research Foundation, 2021–2024, ¥100,000.
+6. **Mechanism of digestion and metabolism of Pickering emulsion stabilized by milled black rice particles.** Guangzhou Basic and Applied Basic Research Foundation, 2022–2024, ¥50,000.
+7. **Deep processing and industrialization of rice products.** Guangdong Province Rural Science and Technology Special Correspondent Project, 2021–2024, ¥300,000.
+8. **Multi-dimensional anti-oxidation mechanism of Pickering emulsion stabilized by milled black rice particles.** Fundamental Research Funds for the Central Universities, 2021–2022, ¥90,000.
+9. **Functional food delivery efficiency technology innovation team.** Program for Guangdong Introducing Innovative and Entrepreneurial Teams, 2020–2025, ¥10,000,000.
 
 ## Chinese Patents
 1. **Xuanxuan Lu**, Qingrong Huang, Yong Wang. *A method for preparing whole grain particles stabilized functional Pickering emulsion.* **ZL 202110398269.X**.
