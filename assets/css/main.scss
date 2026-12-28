@@ -213,3 +213,26 @@ body,
     max-width: 220px;
   }
 }
+
+.page__footer {
+  margin-top: 1em !important;
+  padding-bottom: 0.6em !important;
+}
+
+.page__footer footer {
+  padding: 0.6em 0 !important;
+  line-height: 1.35 !important;
+  font-size: 0.75em !important;
+}
+
+.page__footer-follow,
+.page__footer-copyright {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.page__footer-follow ul,
+.page__footer-follow li {
+  margin-bottom: 0.2em !important;
+  display: inline-block;
+}
