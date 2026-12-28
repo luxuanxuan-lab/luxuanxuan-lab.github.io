@@ -18,7 +18,7 @@ redirect_from:
 * 2023, **Special Award, China Food Industry Association Science and Technology Award** (“Key technology and industrialization application of functional food stability and bioactivity enhancement”)
 
 ## Awarded Grants
-1.**An intelligent food preparation system to provide nutrient-optimised soft meals for persons with disabilities.** Fu Hong Society, 2026-2029, HKD 800,000.
+1. **An intelligent food preparation system to provide nutrient-optimised soft meals for persons with disabilities.** Fu Hong Society, 2026-2029, HKD 800,000.
 2. **Approach and mechanism of interface engineering to improve oxidation stability of diglycerol-based emulsion.** National Natural Science Foundation–Youth Science Foundation Project, 2024–2026, ¥300,000.
 3. **Exploration of Functional Probiotics and Enhancement of Biological Efficacy.** National Foreign Expert Project, 2024–2025, ¥200,000.
 4. **Development and demonstration of key technologies and equipment for green processing of healthy special oils and fats.** Guangdong Key Research and Development Project, 2021–2024, ¥13,000,000.
