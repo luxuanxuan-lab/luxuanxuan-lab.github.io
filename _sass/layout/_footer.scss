@@ -102,3 +102,22 @@
     }
   }
 }
+
+.page__footer {
+  margin-top: 0.5em !important;
+  padding-bottom: 0.3em !important;
+}
+
+.page__footer footer {
+  padding-top: 0.4em !important;
+  padding-bottom: 0.4em !important;
+  line-height: 1.25 !important;
+  font-size: 0.72em !important;
+}
+
+.page__footer-follow,
+.page__footer-follow ul,
+.page__footer-copyright {
+  margin: 0 !important;
+  padding: 0 !important;
+}
